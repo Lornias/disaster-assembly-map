@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f2f6fa;
+  margin: 0;
+  color: #222;
+}
+
+.container {
+  width: 95%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15px;
+}
+
+#languageSelect {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  background: white;
+}
+
+h1 {
+  margin-top: 20px;
+  color: #0b3d91;
+}
+
+#subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.disaster-box {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 15px auto;
+  max-width: 700px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.disaster-buttons button {
+  background-color: #ff9800;
+}
+
+.disaster-buttons button:hover {
+  background-color: #e68900;
+}
+
+.disaster-buttons button.active {
+  background-color: #d32f2f;
+}
+
+#disasterAdvice {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #333;
+}
+
+.search-box {
+  margin-top: 20px;
+}
+
+input {
+  padding: 12px;
+  width: 260px;
+  max-width: 80%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+button {
+  padding: 11px 16px;
+  margin: 6px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007BFF;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#map {
+  height: 520px;
+  margin: 20px auto;
+  border-radius: 12px;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+#results {
+  margin: 20px auto;
+  text-align: left;
+  width: 95%;
+  max-width: 600px;
+}
+
+.result-item {
+  background: white;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.result-item b {
+  color: #0b3d91;
+}
+
+.result-item a {
+  display: inline-block;
+  margin-top: 6px;
+  color: #007BFF;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.result-item a:hover {
+  text-decoration: underline;
+}
+
+body[dir="rtl"] #results {
+  text-align: right;
+}

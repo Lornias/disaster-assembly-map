@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Afet Toplanma Alanları</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="top-bar">
+      <select id="languageSelect" onchange="changeLanguage(this.value)">
+        <option value="tr">🇹🇷 Türkçe</option>
+        <option value="en">🇬🇧 English</option>
+        <option value="ar">🇸🇦 العربية</option>
+        <option value="de">🇩🇪 Deutsch</option>
+        <option value="fr">🇫🇷 Français</option>
+        <option value="es">🇪🇸 Español</option>
+        <option value="ru">🇷🇺 Русский</option>
+      </select>
+    </div>
+
+    <h1 id="title">En Yakın Toplanma Alanını Bul</h1>
+    <p id="subtitle">Afet anında konumuna en yakın güvenli toplanma alanlarını görüntüle.</p>
+
+    <div class="disaster-box">
+      <h3 id="disasterTitle">Afet Türü Seç</h3>
+
+      <div class="disaster-buttons">
+        <button onclick="selectDisaster('earthquake')" id="earthquakeBtn">Deprem</button>
+        <button onclick="selectDisaster('flood')" id="floodBtn">Sel</button>
+        <button onclick="selectDisaster('fire')" id="fireBtn">Yangın</button>
+      </div>
+
+      <p id="disasterAdvice">
+        Afet türü seçildiğinde özel yönlendirme burada görünecek.
+      </p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="locationInput" placeholder="Konum gir (örn: Pendik)">
+      <br>
+      <button onclick="findLocation()" id="searchBtn">Konum Ara</button>
+      <button onclick="getUserLocation()" id="useLocationBtn">Konumumu Kullan</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="results">
+      <p id="startText">Konum gir veya konum izni ver.</p>
+    </div>
+
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
