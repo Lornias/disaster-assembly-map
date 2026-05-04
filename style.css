@@ -1,9 +1,38 @@
 body {
   font-family: Arial, sans-serif;
   text-align: center;
-  background: #f2f6fa;
   margin: 0;
-  color: #222;
+  color: #1f2937;
+
+  background:
+    linear-gradient(rgba(255,255,255,0.55), rgba(255,255,255,0.6)),
+    url("pictures/disaster-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.disaster-box,
+#map,
+.result-item {
+  backdrop-filter: blur(8px);
+}
+
+.disaster-box {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(255,255,255,0.6);
+}
+
+#map {
+  border: 3px solid white;
+}
+
+.search-box {
+  background: rgba(255,255,255,0.82);
+  display: inline-block;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.12);
 }
 
 .container {
